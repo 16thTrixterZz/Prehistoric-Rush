@@ -1,0 +1,28 @@
+dinosaur-game/
+├── src/
+│   └── DinosaurGame.java
+└── assets/
+    └── sprites/
+        ├── dino/               ← PUT DINO SPRITES HERE
+        │   ├── dino_run_1.png
+        │   ├── dino_run_2.png
+        │   ├── dino_jump.png
+        │   ├── dino_duck.png
+        │   └── dino_dead.png
+        ├── obstacles/           ← PUT OBSTACLES HERE
+        │   ├── cactus_small.png
+        │   ├── cactus_large.png
+        │   ├── cactus_group.png
+        │   ├── bird_fly_1.png
+        │   ├── bird_fly_2.png
+        │   └── rock.png
+        ├── environment/         ← PUT BACKGROUND HERE
+        │   ├── cloud.png
+        │   ├── ground_1.png
+        │   ├── ground_2.png
+        │   ├── moon.png
+        │   └── star.png
+        └── ui/                  ← PUT UI ELEMENTS HERE
+            ├── game_over.png
+            ├── replay_button.png
+            └── score_board.png
